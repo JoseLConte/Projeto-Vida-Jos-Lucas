@@ -3,8 +3,8 @@
 :root {
     --cor-de-fundo: #ffffff00;
     --verde: #0730b8;
-    --branco: #000000;
-    --botao-ativo: #000000;
+    --branco: #ffffff;
+    --botao-ativo: #ffffff;
     --botao-inativo: rgb(255, 250, 250);
     --texto-fundo: rgb(0, 0, 8);
 }
